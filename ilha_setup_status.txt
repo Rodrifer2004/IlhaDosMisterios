@@ -1,0 +1,5 @@
+02:02:53  Prototipos de detalhe atuais: 1
+02:02:53    [0] Grass_A
+02:02:53  Vegetacao leve aplicada. Celulas: Grass_A 81515, Grass_B 29523, Fern_A 14859, Plant_B 10349, Bush_A 5752, removidas 5851
+02:02:53  Iniciando build. Cenas: Assets/Scenes/Ilha.unity
+02:04:02  Build terminou: Succeeded, 69 s, erros 1, avisos 1
